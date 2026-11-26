@@ -747,9 +747,9 @@ virCHMonitorBuildNetJson(virDomainNetDef *net,
         return -1;
 
     // Cloud-Hypervisor disables network offload by default.
-    if (virJSONValueObjectAppendBoolean(net_json, "offload_csum", true) < 0 ||
-        virJSONValueObjectAppendBoolean(net_json, "offload_tso", true) < 0 ||
-        virJSONValueObjectAppendBoolean(net_json, "offload_ufo", true) < 0)
+    if (virJSONValueObjectAppendBoolean(net_json, "offload_csum", false) < 0 ||
+        virJSONValueObjectAppendBoolean(net_json, "offload_tso", false) < 0 ||
+        virJSONValueObjectAppendBoolean(net_json, "offload_ufo", false) < 0)
         return -1;
 
     if (net->virtio != NULL) {
