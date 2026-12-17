@@ -10,16 +10,16 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1797508565,
-        "narHash": "sha256-8v1t4aJ9Feg1fjrfSN0ZHBkKNsqYhe7Tbw4TIvEtH6A=",
-        "owner": "cyberus-technology",
+        "lastModified": 1797522195,
+        "narHash": "sha256-DzWVzksdLH21KqpdM/oX69HF8zgjHER4LN8ZNzQEumc=",
+        "owner": "tpressure",
         "repo": "cloud-hypervisor",
-        "rev": "9121aeb77c1e2c994b23e0f334c11f84884d10a0",
+        "rev": "63f365590328a83d940d69e364a9327dff34e0fc",
         "type": "github"
       },
       "original": {
-        "owner": "cyberus-technology",
-        "ref": "gardenlinux",
+        "owner": "tpressure",
+        "ref": "granite-rapids",
         "repo": "cloud-hypervisor",
         "type": "github"
       }
